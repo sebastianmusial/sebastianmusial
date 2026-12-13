@@ -1,0 +1,18 @@
+# Updates the "Latest from the blog" list in the profile README once a day.
+# Goes into the sebastianmusial/sebastianmusial repo as .github/workflows/blog-posts.yml
+name: Latest blog posts
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: 'https://sebastianmusial.pl/en/blog/feed.xml'
+          max_post_count: 5
