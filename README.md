@@ -16,6 +16,11 @@ On the side I make websites and AI automations for small businesses: **[sebastia
 **Latest from the blog**
 
 <!-- BLOG-POST-LIST:START -->
+- [Project requirements: how to describe what you need](https://sebastianmusial.pl/en/blog/project-requirements/)
+- [n8n and Make automation examples for a business](https://sebastianmusial.pl/en/blog/automation-examples-n8n-make/)
+- [AI audit: what it checks and when it pays off](https://sebastianmusial.pl/en/blog/ai-audit/)
+- [How long does it take to build a business website?](https://sebastianmusial.pl/en/blog/how-long-does-a-website-take/)
+- [How to choose a web developer: 10 questions to ask](https://sebastianmusial.pl/en/blog/how-to-choose-a-web-developer/)
 <!-- BLOG-POST-LIST:END -->
 
 [Blog](https://sebastianmusial.pl/en/blog/) · [Open source](https://sebastianmusial.pl/en/open-source/) · [CV](https://sebastianmusial.pl/en/cv/) · [LinkedIn](https://www.linkedin.com/in/musialsebastian/) · kontakt@sebastianmusial.pl
