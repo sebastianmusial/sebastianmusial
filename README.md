@@ -16,11 +16,11 @@ On the side I make websites and AI automations for small businesses: **[sebastia
 **Latest from the blog**
 
 <!-- BLOG-POST-LIST:START -->
+- [AI software factory: what it means for your project](https://sebastianmusial.pl/en/blog/ai-software-factory/)
 - [App maintenance after launch: what it covers](https://sebastianmusial.pl/en/blog/app-maintenance/)
 - [Multilingual website: when it is worth it and how](https://sebastianmusial.pl/en/blog/multilingual-website/)
 - [Project requirements: how to describe what you need](https://sebastianmusial.pl/en/blog/project-requirements/)
 - [n8n and Make automation examples for a business](https://sebastianmusial.pl/en/blog/automation-examples-n8n-make/)
-- [AI audit: what it checks and when it pays off](https://sebastianmusial.pl/en/blog/ai-audit/)
 <!-- BLOG-POST-LIST:END -->
 
 [Blog](https://sebastianmusial.pl/en/blog/) · [Open source](https://sebastianmusial.pl/en/open-source/) · [CV](https://sebastianmusial.pl/en/cv/) · [LinkedIn](https://www.linkedin.com/in/musialsebastian/) · kontakt@sebastianmusial.pl
