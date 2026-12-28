@@ -16,11 +16,11 @@ On the side I make websites and AI automations for small businesses: **[sebastia
 **Latest from the blog**
 
 <!-- BLOG-POST-LIST:START -->
+- [Will AI replace developers? Code versus software](https://sebastianmusial.pl/en/blog/will-ai-replace-developers/)
 - [What is Claude Code? What it changes in your project](https://sebastianmusial.pl/en/blog/what-is-claude-code/)
 - [AI invoice processing: from PDF to your system](https://sebastianmusial.pl/en/blog/ai-invoice-processing/)
 - [AI software factory: what it means for your project](https://sebastianmusial.pl/en/blog/ai-software-factory/)
 - [App maintenance after launch: what it covers](https://sebastianmusial.pl/en/blog/app-maintenance/)
-- [Multilingual website: when it is worth it and how](https://sebastianmusial.pl/en/blog/multilingual-website/)
 <!-- BLOG-POST-LIST:END -->
 
 [Blog](https://sebastianmusial.pl/en/blog/) · [Open source](https://sebastianmusial.pl/en/open-source/) · [CV](https://sebastianmusial.pl/en/cv/) · [LinkedIn](https://www.linkedin.com/in/musialsebastian/) · kontakt@sebastianmusial.pl
